@@ -20,10 +20,10 @@ logging.basicConfig(
 logger = logging.getLogger(name)
 
 # ==================== কনফিগারেশন ====================
-BOT_TOKEN = "আপনার_বট_টোকেন_এখানে_দিন"
-ADMIN_ID = আপনার_টেলিগ্রাম_আইডি  # সংখ্যায়
+BOT_TOKEN = "8672935820:AAFwD5aNYkUDp6VVY_GQEomiorx13TcVlcs"
+ADMIN_ID = 6992010963  # সংখ্যায়
 REQUIRED_CHANNEL_ID = -1001234567890  # চ্যানেল আইডি
-REQUIRED_CHANNEL_USERNAME = "YourChannelUsername"  # @ ছাড়া
+REQUIRED_CHANNEL_USERNAME = "@knhjjjo"  # @ ছাড়া
 
 # ডিরেক্টরি তৈরি করুন
 Path("downloads").mkdir(exist_ok=True)
@@ -146,7 +146,7 @@ users = load_json("users.json")
     is_subscribed = await check_subscription(context, user_id)
     
     if not is_subscribed:
-        keyboard = [[InlineKeyboardButton("📢 চ্যানেল যোগ দিন", url=f"https://t.me/{REQUIRED_CHANNEL_USERNAME}")]]
+        keyboard = [[InlineKeyboardButton("📢 চ্যানেল যোগ দিন", url=f"https://t.me/knhjjjo")]]
         await update.message.reply_text(
             "🔒 প্রথমে চ্যানেল সাবস্ক্রাইব করুন।\nপরে /start দিন।",
             reply_markup=InlineKeyboardMarkup(keyboard)
